@@ -1,9 +1,8 @@
 # Built APKs, copied here by scripts/apk.sh
 /dist/
 
-# Reference pictures and videos stay local; only the base workout is shared
-/references/*
-!/references/workouts.jpg
+# Local reference material, never shared
+/references/
 
 # Signing keys and secrets
 *.jks

@@ -47,4 +47,4 @@ docker compose -f .devcontainer/compose.yaml exec dev bash
 - المنبه للموبايلات بس. أي كود منبه يعدي على `supportsAlarms` في `app/lib/core/device_features.dart`.
 - أي قيمة ممكن المستخدم يحب يغيرها تبقى إعداد، مش رقم ثابت في الشاشة.
 - العربي والإنجليزي مع بعض دايمًا: أي نص يتضاف في ملفين `app/lib/l10n/*.arb`، والاختبارات بتفشل لو ناقص في لغة.
-- رسومات `references/workouts.jpg` مرجع شخصي، وما تتنشرش مع التطبيق.
+- فولدر `references/` نسخة محلية فقط ومش موجود على Git. رسوماته مرجع شخصي وما تتنشرش مع التطبيق.

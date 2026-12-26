@@ -30,11 +30,12 @@ Nothing has been pushed to GitHub yet.
 - **Everything is customisable:** days, times, sounds, exercises, counts, rest.
 - **Languages:** Arabic and English are always built together. The app follows
   the phone's language, falls back to English, and can be switched in the app.
+- **`references/` is local only:** never tracked by Git, on the owner's request.
 - **Test phone:** OnePlus 10 Pro (NE2213), Android 16, OxygenOS 16, arm64.
 
 ## Base workout
 
-From `references/workouts.jpg`, about 20 minutes without equipment: 40 push-ups,
+From `references/workouts.jpg` (local only, not in Git), about 20 minutes without equipment: 40 push-ups,
 40 squats, 50 jumping jacks, 50 mountain climbers, 20 crunches, 20 leg raises,
 1 minute plank. The character in that picture resembles Spider-Man, so original
 artwork is needed before publishing.
