@@ -13,7 +13,8 @@ Last updated: 2026-12-26
 | 5. Research competitors and pick features | |
 | 6. Publishing | |
 
-Nothing has been pushed to GitHub yet.
+Repository: `MIsmail80/shidd-app` (public). Work goes on `develop`; `main` stays
+empty until the first release. Never commit private details: anyone can read this.
 
 ## Decisions
 
