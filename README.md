@@ -2,6 +2,8 @@
 
 تطبيق تمارين شخصي بمنبه قوي، مكتوب بـ Flutter. البداية على Android، والكود متوافق مع iOS.
 
+الخطة والقرارات في [docs/PLAN.md](docs/PLAN.md).
+
 ## التشغيل على جهاز جديد
 
 المطلوب: Docker وGit وVS Code مع إضافة Dev Containers. الباقي كله (Flutter وJava وAndroid SDK) بينزل لوحده جوه الحاوية.
