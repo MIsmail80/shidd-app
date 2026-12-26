@@ -43,5 +43,11 @@ RUN curl -fsSL -o /tmp/flutter.tar.xz "https://storage.googleapis.com/flutter_in
  && flutter config --no-analytics \
  && flutter precache --android --web
 
+# The project folder belongs to the host user, which Git rejects by default.
+USER root
+RUN git config --system --add safe.directory /workspace \
+ && git config --system --add safe.directory /workspace/.git
+USER dev
+
 WORKDIR /workspace
 CMD ["sleep", "infinity"]
