@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jpg binary
+*.png binary
+*.mp3 binary
+*.ogg binary
+*.wav binary
+*.ttf binary
+*.jar binary

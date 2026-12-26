@@ -1,0 +1,25 @@
+name: workouts
+services:
+  dev:
+    build: .
+    init: true
+    volumes:
+      - ..:/workspace
+      # Large generated files stay in Docker volumes: faster than a Windows
+      # folder, and they never reach the project folder or GitHub.
+      - gradle:/home/dev/.gradle
+      - pub-cache:/home/dev/.pub-cache
+      # Keeps the debug signing key and the phone's Wi-Fi pairing.
+      - android-user:/home/dev/.android
+      - app-build:/workspace/app/build
+      - app-dart-tool:/workspace/app/.dart_tool
+      - app-android-gradle:/workspace/app/android/.gradle
+    ports:
+      - "127.0.0.1:8090:8090" # browser preview
+volumes:
+  gradle:
+  pub-cache:
+  android-user:
+  app-build:
+  app-dart-tool:
+  app-android-gradle:

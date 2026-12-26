@@ -1,0 +1,15 @@
+# Built APKs, copied here by scripts/apk.sh
+/dist/
+
+# Personal phone screenshots
+/references/Screenshot_*
+
+# Signing keys and secrets
+*.jks
+*.keystore
+key.properties
+.env
+
+.idea/
+*.iml
+.DS_Store

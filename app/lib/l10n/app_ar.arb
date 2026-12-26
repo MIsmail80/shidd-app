@@ -1,0 +1,17 @@
+{
+  "@@locale": "ar",
+  "appTitle": "تماريني",
+  "todayWorkout": "تمرين اليوم",
+  "workoutSummary": "حوالي 20 دقيقة، من غير معدات",
+  "reps": "{count} عدة",
+  "@reps": { "placeholders": { "count": { "type": "int" } } },
+  "seconds": "{count} ثانية",
+  "@seconds": { "placeholders": { "count": { "type": "int" } } },
+  "pushUps": "ضغط",
+  "squats": "قرفصاء",
+  "jumpingJacks": "قفز",
+  "mountainClimbers": "متسلق الجبال",
+  "crunches": "بطن",
+  "legRaises": "رفع الساق",
+  "plank": "بلانك"
+}

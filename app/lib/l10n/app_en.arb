@@ -1,0 +1,15 @@
+{
+  "@@locale": "en",
+  "appTitle": "My Workouts",
+  "todayWorkout": "Today's workout",
+  "workoutSummary": "About 20 minutes, no equipment",
+  "reps": "{count} reps",
+  "seconds": "{count} seconds",
+  "pushUps": "Push-ups",
+  "squats": "Squats",
+  "jumpingJacks": "Jumping jacks",
+  "mountainClimbers": "Mountain climbers",
+  "crunches": "Crunches",
+  "legRaises": "Leg raises",
+  "plank": "Plank"
+}

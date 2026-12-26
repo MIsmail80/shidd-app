@@ -1,0 +1,14 @@
+{
+  "name": "Workouts (Flutter)",
+  "dockerComposeFile": "compose.yaml",
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "dev",
+  "postCreateCommand": "cd app && flutter pub get",
+  "customizations": {
+    "vscode": {
+      "extensions": ["Dart-Code.flutter"],
+      "settings": { "dart.flutterSdkPath": "/opt/flutter" }
+    }
+  }
+}
