@@ -1,4 +1,4 @@
-package app.myworkouts.workouts
+package app.shidd.workout
 
 import io.flutter.embedding.android.FlutterActivity
 
