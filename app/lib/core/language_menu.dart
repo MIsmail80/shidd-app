@@ -12,17 +12,17 @@ class LanguageMenu extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     // Language names stay in their own language, so they are always readable.
-    final options = <(Locale?, String)>[
-      (null, l10n.languageSystem),
+    final options = <(Locale, String)>[
       (const Locale('ar'), 'العربية'),
       (const Locale('en'), 'English'),
     ];
+    final current = Localizations.localeOf(context).languageCode;
     return MenuAnchor(
       menuChildren: [
         for (final (locale, name) in options)
           MenuItemButton(
             leadingIcon: Icon(
-              setting.value == locale
+              current == locale.languageCode
                   ? Icons.radio_button_checked
                   : Icons.radio_button_off,
             ),

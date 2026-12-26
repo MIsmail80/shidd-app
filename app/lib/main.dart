@@ -1,22 +1,39 @@
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'core/language_setting.dart';
+import 'design/theme.dart';
 import 'l10n/app_localizations.dart';
 import 'workout/home_screen.dart';
+import 'workout/workout_settings.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(WorkoutsApp(language: await LanguageSetting.load()));
+  LicenseRegistry.addLicense(() async* {
+    final license = await rootBundle.loadString('fonts/OFL.txt');
+    yield LicenseEntryWithLineBreaks(['Alexandria'], license);
+  });
+  runApp(
+    WorkoutsApp(
+      language: await LanguageSetting.load(),
+      settings: await WorkoutSettings.load(),
+    ),
+  );
 }
 
 class WorkoutsApp extends StatelessWidget {
-  const WorkoutsApp({super.key, required this.language});
+  const WorkoutsApp({
+    super.key,
+    required this.language,
+    required this.settings,
+  });
 
   final LanguageSetting language;
+  final WorkoutSettings settings;
 
   @override
   Widget build(BuildContext context) {
-    const seed = Color(0xFFD32027);
     return ValueListenableBuilder(
       valueListenable: language,
       builder: (context, locale, _) => MaterialApp(
@@ -27,12 +44,8 @@ class WorkoutsApp extends StatelessWidget {
           ...GlobalMaterialLocalizations.delegates,
         ],
         supportedLocales: AppLocalizations.supportedLocales,
-        theme: ThemeData(colorSchemeSeed: seed),
-        darkTheme: ThemeData(
-          colorSchemeSeed: seed,
-          brightness: Brightness.dark,
-        ),
-        home: HomeScreen(language: language),
+        theme: appTheme(),
+        home: HomeScreen(language: language, settings: settings),
       ),
     );
   }

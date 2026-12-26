@@ -4,7 +4,7 @@
   "service": "dev",
   "workspaceFolder": "/workspace",
   "remoteUser": "dev",
-  "postCreateCommand": "cd app && flutter pub get",
+  "postCreateCommand": "bash scripts/fonts.sh && cd app && flutter pub get",
   "customizations": {
     "vscode": {
       "extensions": ["Dart-Code.flutter"],

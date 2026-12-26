@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The shadda from "شدّ". The same shape is in lib/design/brand_mark.dart. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:translateX="30" android:translateY="31">
+        <path
+            android:pathData="M7,15 L7,24 C7,37 24,37 24,24 L24,19 L24,24 C24,37 41,37 41,24 L41,11"
+            android:strokeColor="#F5F3EF"
+            android:strokeWidth="7.5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

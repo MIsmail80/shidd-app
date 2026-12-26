@@ -49,3 +49,6 @@ app.*.map.json
 
 # Generated from lib/l10n/*.arb
 /lib/l10n/app_localizations*.dart
+
+# Downloaded by scripts/fonts.sh
+/fonts/

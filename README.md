@@ -1,4 +1,4 @@
-# شد حيلك (Shidd)
+# شد (Shidd)
 
 تطبيق تمارين شخصي بمنبه قوي، مكتوب بـ Flutter. البداية على Android، والكود متوافق مع iOS.
 
@@ -25,6 +25,7 @@ docker compose -f .devcontainer/compose.yaml exec dev bash
 | `bash scripts/check.sh` | فحص الكود وتشغيل الاختبارات |
 | `bash scripts/apk.sh` | بناء `dist/workouts.apk` للموبايل |
 | `bash scripts/phone.sh` (من Git Bash على ويندوز، مش الحاوية) | بناء وتثبيت وفتح التطبيق على الموبايل بالـ USB |
+| `bash scripts/fonts.sh` | تنزيل خط التطبيق؛ بيشتغل لوحده مع الفحص والبناء |
 | `cd app && flutter run -d web-server --web-hostname 0.0.0.0 --web-port 8090` | معاينة في المتصفح على http://localhost:8090 |
 
 ## التجربة على الموبايل بالـ Wi-Fi

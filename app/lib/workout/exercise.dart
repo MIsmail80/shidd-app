@@ -18,15 +18,32 @@ enum ExerciseKind {
     legRaises => l10n.legRaises,
     plank => l10n.plank,
   };
+
+  /// Short tips for doing it correctly.
+  List<String> cues(AppLocalizations l10n) => switch (this) {
+    pushUps => l10n.pushUpsCues,
+    squats => l10n.squatsCues,
+    jumpingJacks => l10n.jumpingJacksCues,
+    mountainClimbers => l10n.mountainClimbersCues,
+    crunches => l10n.crunchesCues,
+    legRaises => l10n.legRaisesCues,
+    plank => l10n.plankCues,
+  }.split('\n');
 }
 
 /// What finishes an exercise: a number of reps, or a length of time.
 sealed class Target {
   const Target();
 
-  String label(AppLocalizations l10n) => switch (this) {
-    RepsTarget(:final count) => l10n.reps(count),
-    TimeTarget(:final duration) => l10n.seconds(duration.inSeconds),
+  int get amount => switch (this) {
+    RepsTarget(:final count) => count,
+    TimeTarget(:final duration) => duration.inSeconds,
+  };
+
+  /// The word shown next to [amount].
+  String unit(AppLocalizations l10n) => switch (this) {
+    RepsTarget() => l10n.repsUnit(amount),
+    TimeTarget() => l10n.secondsUnit(amount),
   };
 }
 
@@ -45,6 +62,8 @@ class WorkoutStep {
   final ExerciseKind kind;
   final Target target;
 }
+
+const defaultWorkoutMinutes = 20;
 
 /// The starting workout, taken from references/workouts.jpg.
 const defaultWorkout = [

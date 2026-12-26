@@ -1,4 +1,4 @@
-# Shidd / شد حيلك
+# Shidd / شد
 
 Personal workout assistant with strong, audible alarms. Flutter, Android first.
 Setup, commands and project rules are in [README.md](README.md); the roadmap,
