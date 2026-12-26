@@ -13,3 +13,6 @@ key.properties
 .idea/
 *.iml
 .DS_Store
+
+# Portable adb, downloaded by scripts/phone.sh
+/.tools/

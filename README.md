@@ -22,6 +22,7 @@ docker compose -f .devcontainer/compose.yaml exec dev bash
 |---|---|
 | `bash scripts/check.sh` | فحص الكود وتشغيل الاختبارات |
 | `bash scripts/apk.sh` | بناء `dist/workouts.apk` للموبايل |
+| `bash scripts/phone.sh` (من Git Bash على ويندوز، مش الحاوية) | بناء وتثبيت وفتح التطبيق على الموبايل بالـ USB |
 | `cd app && flutter run -d web-server --web-hostname 0.0.0.0 --web-port 8090` | معاينة في المتصفح على http://localhost:8090 |
 
 ## التجربة على الموبايل بالـ Wi-Fi
@@ -43,5 +44,5 @@ docker compose -f .devcontainer/compose.yaml exec dev bash
 
 - المنبه للموبايلات بس. أي كود منبه يعدي على `supportsAlarms` في `app/lib/core/device_features.dart`.
 - أي قيمة ممكن المستخدم يحب يغيرها تبقى إعداد، مش رقم ثابت في الشاشة.
-- النصوص كلها في `app/lib/l10n/*.arb`، بالعربي والإنجليزي.
+- العربي والإنجليزي مع بعض دايمًا: أي نص يتضاف في ملفين `app/lib/l10n/*.arb`، والاختبارات بتفشل لو ناقص في لغة.
 - رسومات `references/workouts.jpg` مرجع شخصي، وما تتنشرش مع التطبيق.

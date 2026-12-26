@@ -1,6 +1,8 @@
 {
   "@@locale": "ar",
   "appTitle": "تماريني",
+  "language": "اللغة",
+  "languageSystem": "لغة الموبايل",
   "todayWorkout": "تمرين اليوم",
   "workoutSummary": "حوالي 20 دقيقة، من غير معدات",
   "reps": "{count} عدة",
